@@ -1,2 +1,2 @@
 # MovieBooking
-It is a movie ticket booking 
+It is a movie ticket booking application
